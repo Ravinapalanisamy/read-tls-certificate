@@ -1,3 +1,4 @@
+
 Read a TLS Certificate
 
 1. What I Did
@@ -33,3 +34,5 @@ Read a TLS Certificate
 Result
 
 Successfully learned how to inspect and verify TLS certificates using OpenSSL in Oracle Kali Linux.
+# read-tls-certificate
+TLS certificates
